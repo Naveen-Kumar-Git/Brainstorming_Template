@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Brainstorming Template</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(120deg, #4b6cb7 0%, #182848 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .template-section {
+            padding: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            color: #4b6cb7;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-title i {
+            margin-right: 10px;
+            background: #4b6cb7;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .input-field {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        
+        .input-field:focus {
+            outline: none;
+            border-color: #4b6cb7;
+            box-shadow: 0 0 0 3px rgba(75, 108, 183, 0.2);
+        }
+        
+        textarea.input-field {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .evaluation-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .evaluation-table th, .evaluation-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        
+        .evaluation-table th {
+            background-color: #f8f9fa;
+        }
+        
+        .evaluation-table input {
+            width: 50px;
+            text-align: center;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .feature-list {
+            list-style-type: none;
+            margin: 15px 0;
+        }
+        
+        .feature-list li {
+            background: #f8f9fa;
+            margin-bottom: 10px;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border-left: 4px solid #4b6cb7;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #4b6cb7;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: background 0.3s, transform 0.2s;
+        }
+        
+        .btn:hover {
+            background: #3a5795;
+            transform: translateY(-2px);
+        }
+        
+        .btn-print {
+            background: #28a745;
+            margin-left: 10px;
+        }
+        
+        .btn-print:hover {
+            background: #218838;
+        }
+        
+        .actions {
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                border-radius: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.3rem;
+            }
+            
+            .evaluation-table {
+                font-size: 0.9rem;
+            }
+            
+            .actions {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .btn {
+                width: 100%;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Project Brainstorming Template</h1>
+            <p class="subtitle">A step-by-step fill-in template to help you generate, evaluate, and plan your next project idea</p>
+        </header>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-bullseye"></i> 1. Define Purpose</h2>
+            <input type="text" class="input-field" placeholder="Why do I want to start this project?">
+            <input type="text" class="input-field" placeholder="Goal (e.g., learning, solving a problem, portfolio, business idea)">
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-puzzle-piece"></i> 2. Select a Theme / Problem Area</h2>
+            <input type="text" class="input-field" placeholder="Broad domain (Technology, Education, Health, etc.)">
+            <input type="text" class="input-field" placeholder="Specific problem space I'm interested in">
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-lightbulb"></i> 3. Generate Raw Ideas</h2>
+            <p><em>Use any method: mind map, SCAMPER, freewriting, pain points, reverse thinking</em></p>
+            <input type="text" class="input-field" placeholder="Idea 1">
+            <input type="text" class="input-field" placeholder="Idea 2">
+            <input type="text" class="input-field" placeholder="Idea 3">
+            <input type="text" class="input-field" placeholder="Idea 4">
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-clipboard-list"></i> 4. Evaluate Ideas (Score 1–5 for each)</h2>
+            <table class="evaluation-table">
+                <thead>
+                    <tr>
+                        <th>Idea</th>
+                        <th>Feasibility (skills/resources)</th>
+                        <th>Impact (usefulness)</th>
+                        <th>Uniqueness</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Idea 1</td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" readonly></td>
+                    </tr>
+                    <tr>
+                        <td>Idea 2</td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" readonly></td>
+                    </tr>
+                    <tr>
+                        <td>Idea 3</td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="number" readonly></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-trophy"></i> 5. Choose Top Idea(s)</h2>
+            <input type="text" class="input-field" placeholder="Selected idea">
+            <textarea class="input-field" placeholder="Why this one stands out"></textarea>
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-question-circle"></i> 6. Problem Statement (1–2 lines)</h2>
+            <textarea class="input-field" placeholder="Clearly define the problem you're solving"></textarea>
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-cogs"></i> 7. Features / Solution Outline</h2>
+            <h3>Must-have features:</h3>
+            <ul class="feature-list">
+                <li><input type="text" class="input-field" placeholder="Feature 1"></li>
+                <li><input type="text" class="input-field" placeholder="Feature 2"></li>
+            </ul>
+            
+            <h3>Nice-to-have features:</h3>
+            <ul class="feature-list">
+                <li><input type="text" class="input-field" placeholder="Feature 1"></li>
+                <li><input type="text" class="input-field" placeholder="Feature 2"></li>
+            </ul>
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-tools"></i> 8. Tools / Technologies Needed</h2>
+            <input type="text" class="input-field" placeholder="List the tools, technologies, and resources you'll need">
+        </div>
+        
+        <div class="template-section">
+            <h2 class="section-title"><i class="fas fa-forward"></i> 9. First Step to Start</h2>
+            <input type="text" class="input-field" placeholder="What is the very first action you will take to begin this project?">
+        </div>
+        
+        <div class="actions">
+            <button class="btn" id="saveBtn">Save Template</button>
+            <button class="btn btn-print" id="printBtn">Print Template</button>
+        </div>
+        
+        <footer>
+            <p>Project Brainstorming Template | Designed for creative project planning</p>
+        </footer>
+    </div>
+
+    <script>
+        // Add interactivity to calculate totals in the evaluation table
+        document.querySelectorAll('.evaluation-table input[type="number"]:not([readonly])').forEach(input => {
+            input.addEventListener('input', calculateTotal);
+        });
+        
+        function calculateTotal() {
+            const rows = document.querySelectorAll('.evaluation-table tbody tr');
+            
+            rows.forEach(row => {
+                const inputs = row.querySelectorAll('input[type="number"]:not([readonly])');
+                const totalInput = row.querySelector('input[readonly]');
+                
+                let total = 0;
+                let allFilled = true;
+                
+                inputs.forEach(input => {
+                    if (input.value) {
+                        total += parseInt(input.value);
+                    } else {
+                        allFilled = false;
+                    }
+                });
+                
+                if (allFilled) {
+                    totalInput.value = total;
+                } else {
+                    totalInput.value = '';
+                }
+            });
+        }
+        
+        // Print functionality
+        document.getElementById('printBtn').addEventListener('click', function() {
+            window.print();
+        });
+        
+        // Save functionality (basic example)
+        document.getElementById('saveBtn').addEventListener('click', function() {
+            alert('Template saved successfully! (This is a demo - in a real application, your data would be saved)');
+        });
+    </script>
+</body>
+</html>
